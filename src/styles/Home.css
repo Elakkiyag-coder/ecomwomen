@@ -1,0 +1,107 @@
+.home {
+  width: 100%;
+  padding-bottom: 40px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 8%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.85);
+  padding: 20px 30px;
+  border-radius: 12px;
+}
+
+.hero-text h1 {
+  color: #e80071;
+  font-size: 2.5rem;
+}
+
+.hero-text p {
+  margin: 10px 0;
+}
+
+.hero-text button {
+  background: #e80071;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* OFFER STRIP */
+.offer-strip {
+  display: flex;
+  justify-content: space-around;
+  background: #ffe4ef;
+  padding: 12px;
+  font-weight: bold;
+  flex-wrap: wrap;
+}
+
+/* SECTIONS */
+.section-title {
+  margin: 30px 20px 15px;
+  color: #e80071;
+}
+
+/* CATEGORIES */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 15px;
+  padding: 0 20px;
+}
+
+.cat-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.cat-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.cat-card p {
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* TRENDING */
+.trending {
+  display: flex;
+  gap: 15px;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.trend-card {
+  flex: 1;
+  min-width: 200px;
+  background: linear-gradient(135deg, #ff5fa2, #ff94c2);
+  color: white;
+  padding: 25px;
+  border-radius: 16px;
+  font-size: 1.1rem;
+  text-align: center;
+}

@@ -1,0 +1,20 @@
+.auth-box {
+  width: 100%;
+  max-width: 380px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: var(--light-pink);
+  border-radius: 10px;
+}
+
+.auth-box h2 {
+  text-align: center;
+  color: var(--pink);
+}
+
+.auth-box input,
+.auth-box button {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 1rem;
+}
